@@ -1,0 +1,20 @@
+{
+  "name": "payment_retry_engine",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/abhinav-3202/payment-retry-engine#readme",
+  "bugs": {
+    "url": "https://github.com/abhinav-3202/payment-retry-engine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhinav-3202/payment-retry-engine.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
